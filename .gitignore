@@ -1,0 +1,9 @@
+data/
+output/
+__pycache__/
+*.pyc
+*.db*
+.env*
+.venv/
+.vscode/
+.idea/
